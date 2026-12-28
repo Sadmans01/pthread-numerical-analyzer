@@ -35,3 +35,13 @@ geometric mean is **12**.
 
 Supply at least 12,000 positive integers. See [implementation notes](SOURCE_NOTES.md)
 for details about input assumptions and thread portability.
+
+## Sample output
+
+With the generated input, the final summary is:
+
+```text
+Main program thread: Max of the Sums = 12000
+Main program thread: Max of the root of the sum of the squares = 379.473319
+Main program thread: Max of the Geometric Averages = 12.000000
+```
